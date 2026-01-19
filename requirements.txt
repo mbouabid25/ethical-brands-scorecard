@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-openai
+langchain-community
+tavily-python
+pydantic
+pandas
+plotly
+python-dotenv
